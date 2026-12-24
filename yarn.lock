@@ -1230,12 +1230,11 @@
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
 "@casualbot/jest-sonar-reporter@^2.2.7":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@casualbot/jest-sonar-reporter/-/jest-sonar-reporter-2.4.0.tgz#6d072b06585c1b32075306ffb6a491630bdc4c85"
-  integrity sha512-RTLup4WsQsLDlJYb01IjW2rMGcVq9F732VME2Qs1MxEgYaBcNZoI10ac+DwNOb8Rd3vP/ghrVZMoalMyn6isBg==
+  version "2.8.0"
+  resolved "https://registry.yarnpkg.com/@casualbot/jest-sonar-reporter/-/jest-sonar-reporter-2.8.0.tgz#1c4d2f281c0d0c6e8a72334d93575e8342d11e74"
+  integrity sha512-t/r+TtP2Ko7aI0mC2mzNQ/kzV3EepRjnbbwHKtzU/ABzuoV79+IxxCnQTPAtRsYVbu0fE2aqbkrTyuW0adtSbw==
   dependencies:
     mkdirp "1.0.4"
-    uuid "8.3.2"
     xml "1.0.1"
 
 "@cspotcode/source-map-support@^0.8.0":
@@ -7523,11 +7522,6 @@ util@~0.12.0:
     is-typed-array "^1.1.3"
     safe-buffer "^5.1.2"
     which-typed-array "^1.1.2"
-
-uuid@8.3.2:
-  version "8.3.2"
-  resolved "https://registry.yarnpkg.com/uuid/-/uuid-8.3.2.tgz#80d5b5ced271bb9af6c445f21a1a04c606cefbe2"
-  integrity sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==
 
 v8-compile-cache-lib@^3.0.1:
   version "3.0.1"
